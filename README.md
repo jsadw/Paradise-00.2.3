@@ -3,10 +3,6 @@
 # ✧ 𝐏 𝐀 𝐑 𝐀 𝐃 𝐈 𝐒 𝐄 ✧ (`v00.2.3.00`)
 **Chill Vibes • Gaming • Real Connections**
 
-[![Live Website](https://shields.io🌐_Live_Website-Visit_PARADISE-8B5CF6?style=for-the-badge)](https://github.io)
-[![Discord](https://shields.io💬_Discord-Join_101%2B_Members-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg)
-![Version](https://shields.io)
-
 *The official interactive community hub, progression platform, and showcase for the PARADISE Discord server.*
 
 </div>
